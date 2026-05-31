@@ -1,0 +1,12 @@
+# Core
+numpy
+pandas
+matplotlib
+seaborn
+
+# Notebooks
+jupyter
+ipykernel
+
+# Utilities
+python-dotenv
